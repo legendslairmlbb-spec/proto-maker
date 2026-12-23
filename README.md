@@ -12,7 +12,7 @@ Cocok untuk alat elektronika DC sederhana dalam satu kotak: kipas, lampu, sensor
 
 Yang dibutuhkan hanya Python 3.12 atau 3.13, atau [uv](https://docs.astral.sh/uv/) yang mengunduh Python sendiri. Node tidak dibutuhkan karena situsnya sudah dibangun.
 
-Folder `proyek/` berisi satu contoh: kipas meja portabel bertenaga surya.
+Proyek Anda disimpan di folder `proyek/`. Folder itu tidak ikut ke Git, jadi unduhan dari GitHub dimulai tanpa proyek.
 
 ## Alur kerja
 
