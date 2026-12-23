@@ -1,0 +1,11 @@
+# Pustaka untuk menjalankan Proto Maker. Butuh Python 3.12 sampai 3.13.
+build123d==0.15.0
+nanocct==8.0.2.2
+ezdxf==1.4.5
+fastapi==0.168.4
+httpx==0.29.0
+numpy==2.5.5
+pillow==13.0.0
+pydantic==2.14.4
+reportlab==5.2.0
+uvicorn==0.58.0

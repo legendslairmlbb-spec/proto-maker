@@ -1,0 +1,166 @@
+{
+ "at": "2026-12-23T08:00:00+07:00",
+ "by": "Claude, dari halaman dan foto Tokopedia",
+ "items": [
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/arttechno/new-part-usb-c-tp4056-type-c-18650-battery-batre-charging-module-lithium-liion-ion-protection-cut-of-1731038488941528292",
+   "title": "NEW PART USB C TP4056 TYPE-C 18650 BATTERY BATRE CHARGING MODULE LITHIUM LIION ION PROTECTION CUT OF",
+   "price": 4700,
+   "stock": 1181,
+   "rating": 4.9,
+   "sold": 2000,
+   "shop": "art techno new",
+   "min_order": 2,
+   "looks": [
+    {
+     "component_id": "charger-tp4056-c",
+     "verdict": "same",
+     "seen": "Papan kecil dengan port USB-C di sisi pendek, enam pad, dan chip proteksi.",
+     "differences": []
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/arttechno/mt3608-dc-dc-2a-step-up-boost-converter-module-mini-power-booster",
+   "title": "MT3608 DC-DC 2A Step Up Boost Converter Module Mini Power Booster",
+   "price": 7300,
+   "stock": 375,
+   "rating": 4.9,
+   "sold": 10000,
+   "shop": "art techno new",
+   "min_order": 2,
+   "description": "Dimensi: 37mm x 17mm x 6mm",
+   "looks": [
+    {
+     "component_id": "boost-mt3608",
+     "verdict": "same",
+     "seen": "Papan memanjang dengan satu trimpot biru tegak, tanpa port USB.",
+     "differences": []
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/mitraspareparts/holder-battery-18650-paralel-2-slot-plat-lempeng",
+   "title": "Holder Battery 18650 Paralel 2 Slot ( Plat Lempeng )",
+   "price": 9500,
+   "stock": 492,
+   "rating": 4.9,
+   "sold": 3000,
+   "shop": "Mitra Abadi Spareparts",
+   "min_order": 1,
+   "description": "Dimensi: 7,7 x 4 x 2,1 cm. Holder tanpa kabel, berkaki solder. Bisa dirangkai seri atau paralel.",
+   "looks": [
+    {
+     "component_id": "holder-18650-2p",
+     "verdict": "same",
+     "seen": "Kotak terbuka untuk dua sel berdampingan. Keluarannya kaki solder di bawah, tanpa kabel.",
+     "differences": []
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/tokojelek01/dmegc-inr18650-26e-2600mah-15a-li-ion-18650-3-7v-baterai-original-flat",
+   "title": "DMEGC INR18650-26E 2600mAh 15A Li-ion 18650 3.7v Baterai Original Flat",
+   "price": 10000,
+   "stock": 252,
+   "rating": 5.0,
+   "sold": 5000,
+   "shop": "TokoJelek",
+   "min_order": 1,
+   "looks": [
+    {
+     "component_id": "cell-18650-2600",
+     "verdict": "same",
+     "seen": "Sel tabung polos berujung rata.",
+     "differences": []
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/cncstorebandung/socket-soket-dc-mur-2-1x5-5mm-panel-mount-female-power-supply-bulat",
+   "title": "SOCKET SOKET DC MUR 2.1X5.5MM PANEL MOUNT FEMALE POWER SUPPLY BULAT",
+   "price": 1300,
+   "stock": 890,
+   "rating": 5.0,
+   "sold": 10000,
+   "shop": "CNC STORE BANDUNG",
+   "min_order": 4,
+   "description": "Mounting: panel mount dengan mur. Diameter lobang: 5.5mm. Diameter as: 2.1mm",
+   "looks": [
+    {
+     "component_id": "jack-dc-022k",
+     "verdict": "same",
+     "seen": "Soket hitam berulir kasar dan besar, hampir selebar kepalanya. Ini tipe DC-022K.",
+     "differences": []
+    },
+    {
+     "component_id": "jack-dc-022b",
+     "verdict": "diff",
+     "seen": "Soket hitam berulir kasar dan besar, tipe DC-022K.",
+     "differences": [
+      "ulirnya 11,6 mm, bukan 7,7 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/iotstore/socket-soket-dc-mur-2-1x5-5mm-panel-mount-female-power-supply-bulat",
+   "title": "SOCKET SOKET DC MUR 2.1X5.5MM PANEL MOUNT FEMALE POWER SUPPLY BULAT",
+   "looks": [
+    {
+     "component_id": "jack-dc-022k",
+     "verdict": "same",
+     "seen": "Soket hitam berulir kasar dan besar, hampir selebar kepalanya. Ini tipe DC-022K.",
+     "differences": []
+    },
+    {
+     "component_id": "jack-dc-022b",
+     "verdict": "diff",
+     "seen": "Soket hitam berulir kasar dan besar, tipe DC-022K.",
+     "differences": [
+      "ulirnya 11,6 mm, bukan 7,7 mm"
+     ]
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/cncstorebandung/rocker-switch-saklar-power-kcd21-15-21mm-2-pin-spst-250v-6a-125v-10a-warna-merah-1731127914592044606",
+   "title": "Rocker Switch Saklar Power KCD21 15×21mm",
+   "looks": [
+    {
+     "component_id": "switch-kcd1",
+     "verdict": "same",
+     "seen": "Saklar jungkit persegi panjang dengan dua kaki. Gambar pabrik di fotonya menulis bingkai 21 × 15 mm dan badan 18,5 × 13 mm.",
+     "differences": []
+    }
+   ]
+  },
+  {
+   "marketplace": "tokopedia",
+   "url": "https://www.tokopedia.com/doctrinee/fan-case-12cm-hitam-dc-12v-for-cpu-kipas-casing-komputer-120mm-black",
+   "title": "Fan case 12cm hitam Dc 12v for cpu - Kipas casing komputer 120mm black",
+   "price": 17300,
+   "stock": 13476,
+   "rating": 4.9,
+   "sold": 100,
+   "shop": "Doctrinee",
+   "min_order": 1,
+   "description": "Ukuran: 12 x 12 x 3 cm",
+   "looks": [
+    {
+     "component_id": "fan-120x25-12v",
+     "verdict": "same",
+     "seen": "Rangka persegi dengan empat lubang baut di sudut dan motor bulat di tengah.",
+     "differences": []
+    }
+   ]
+  }
+ ]
+}

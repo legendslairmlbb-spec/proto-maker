@@ -1,0 +1,53 @@
+{
+  "shopee": {
+    "name": "Shopee", "hosts": ["shopee.co.id"], "chrome": true, "first": true,
+    "search": [
+      {"actor": "axery/shopee-scraper", "many": true, "usd": 0.002, "start_usd": 0.005, "input": {"country": "id", "keywords": "$queries", "sort": "relevancy", "maxProducts": "$max"}},
+      {"actor": "xtracto/shopee-search", "usd": 0.005, "input": {"country": "id", "mode": "keyword", "keyword": "$query", "sort": "relevancy", "maxProducts": "$max", "fetchDetail": false}}
+    ],
+    "detail": [
+      {"actor": "xtracto/shopee-product-detail", "usd": 0.015, "input": {"country": "id", "url": "$url"}}
+    ],
+    "images": ["susercontent.com", "shopee.co.id"]
+  },
+  "tokopedia": {
+    "name": "Tokopedia", "hosts": ["tokopedia.com"], "chrome": true, "first": true,
+    "search": [
+      {"actor": "fatihtahta/tokopedia-scraper", "many": true, "usd": 0.0009, "min": 10, "input": {"queries": "$queries", "limit": "$max", "proxyConfiguration": {"useApifyProxy": true}}},
+      {"actor": "shelfscan/tokopedia-scraper", "usd": 0.0015, "input": {"queries": "$queries", "maxItems": "$max", "fetchDetails": true}}
+    ],
+    "detail": [
+      {"actor": "shelfscan/tokopedia-scraper", "many": true, "usd": 0.0015, "input": {"productUrls": "$urls", "maxItems": "$count", "fetchDetails": true}},
+      {"actor": "fatihtahta/tokopedia-scraper", "many": true, "usd": 0.0009, "input": {"startUrls": "$urls", "limit": 10, "proxyConfiguration": {"useApifyProxy": true}}}
+    ],
+    "images": ["tokopedia.net", "tokopedia-static.net", "tokopedia.com"]
+  },
+  "lazada": {
+    "name": "Lazada", "hosts": ["lazada.co.id"],
+    "search": [
+      {"actor": "fatihtahta/lazada-scraper", "many": true, "usd": 0.002, "min": 10, "input": {"country": "id", "queries": "$queries", "sort": "best", "limit": "$max", "enrich_data": false}}
+    ],
+    "detail": [
+      {"actor": "fatihtahta/lazada-scraper", "many": true, "usd": 0.002, "input": {"startUrls": "$urls", "limit": 10}}
+    ],
+    "images": ["slatic.net", "lazcdn.com"]
+  },
+  "blibli": {
+    "name": "Blibli", "hosts": ["blibli.com"],
+    "search": [
+      {"actor": "datawebot/blibli-scraper", "many": true, "usd": 0.0008, "input": {"mode": "search", "searchTerms": "$queries", "maxProducts": "$max", "sortOrders": ["relevansi"]}}
+    ],
+    "detail": [
+      {"actor": "datawebot/blibli-scraper", "many": true, "usd": 0.0008, "input": {"mode": "detail", "productUrls": "$urls"}}
+    ],
+    "images": ["static-src.com", "blibli.com"]
+  },
+  "aliexpress": {
+    "name": "AliExpress", "hosts": ["aliexpress.com", "aliexpress.us"], "abroad": true,
+    "search": [
+      {"actor": "omkar-cloud/aliexpress-search-scraper", "many": true, "usd": 0.002, "input": {"queries": "$queries", "maxResults": "$max", "country_code": "ID", "sort_by": "best_match"}}
+    ],
+    "detail": [],
+    "images": ["alicdn.com", "aliexpress-media.com"]
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "proto-maker"
+version = "1.1.0"
+description = "Dari ide produk fisik sampai komponen, rangkaian, model 3D, gambar teknik, daftar belanja, dan panduan rakit."
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["protomaker*"]

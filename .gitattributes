@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Akhir baris tetap benar walau diunduh sebagai ZIP dari GitHub
+*.bat text eol=crlf
+*.sh text eol=lf
